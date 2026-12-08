@@ -1,0 +1,392 @@
+{
+  "packId": "sakuragaoka-campus-avatars",
+  "schema": 1,
+  "version": "1.0.0",
+  "entries": [
+    {
+      "id": "aki",
+      "path": "avatars/aki.webp",
+      "type": "image/webp",
+      "bytes": 23250,
+      "sha256": "42426b972ae8d7218bd8f913f0e95eebc03e8f2ab2c6f23273fbc64832f3b58f"
+    },
+    {
+      "id": "akito",
+      "path": "avatars/akito.webp",
+      "type": "image/webp",
+      "bytes": 24740,
+      "sha256": "630058e22faba2aff6fcba89142977d7f862884e82ab08c185a3e0b54670c99d"
+    },
+    {
+      "id": "aoi",
+      "path": "avatars/aoi.webp",
+      "type": "image/webp",
+      "bytes": 25936,
+      "sha256": "cda609cad3b3662352454631d33f847fe7fd98f7eaae7be1e71f19696bc5a609"
+    },
+    {
+      "id": "arata",
+      "path": "avatars/arata.webp",
+      "type": "image/webp",
+      "bytes": 26158,
+      "sha256": "b25c66b2fef4e52237bd474bf1203aeca657c4efe9446def405ff8cab3a59011"
+    },
+    {
+      "id": "asahi",
+      "path": "avatars/asahi.webp",
+      "type": "image/webp",
+      "bytes": 26070,
+      "sha256": "19aa9f1d384d826d2f1a40bcdb94a20f25b502bfd24df4365e17d32d0cec2108"
+    },
+    {
+      "id": "azusa",
+      "path": "avatars/azusa.webp",
+      "type": "image/webp",
+      "bytes": 22746,
+      "sha256": "4c7c045523ba35a78b0bacfc87539a92dfb3f27ea0034e9678955dcca8a8f763"
+    },
+    {
+      "id": "chie",
+      "path": "avatars/chie.webp",
+      "type": "image/webp",
+      "bytes": 27184,
+      "sha256": "d368db748a7e9c3ef6782b99defb3db1a6b8d4ed3540d7c4b904b2e4bc939624"
+    },
+    {
+      "id": "chinatsu",
+      "path": "avatars/chinatsu.webp",
+      "type": "image/webp",
+      "bytes": 24712,
+      "sha256": "1e16ce5ef3b13a5c21ce755a3874d4e354cc003a5acc3742f441cf4795eeb3ae"
+    },
+    {
+      "id": "ema",
+      "path": "avatars/ema.webp",
+      "type": "image/webp",
+      "bytes": 23596,
+      "sha256": "dc36d987bba6a640518d1fb25f673ad9b1275a0675d60543acf908fd10e4702d"
+    },
+    {
+      "id": "ginko",
+      "path": "avatars/ginko.webp",
+      "type": "image/webp",
+      "bytes": 29640,
+      "sha256": "34b220c775bafaa254aa9d9f405e9e13d0dab18d976c147a224144e828db2a42"
+    },
+    {
+      "id": "haru",
+      "path": "avatars/haru.webp",
+      "type": "image/webp",
+      "bytes": 29218,
+      "sha256": "d822aab821176779a4dee6f4abca31103d8219d8a1bcfecf4a5bf41f82334cc0"
+    },
+    {
+      "id": "hatsuho",
+      "path": "avatars/hatsuho.webp",
+      "type": "image/webp",
+      "bytes": 20818,
+      "sha256": "1597eac5e66f12c3d8012f3b087036991575fc370fe132bae26a05f4263f19ca"
+    },
+    {
+      "id": "hayate",
+      "path": "avatars/hayate.webp",
+      "type": "image/webp",
+      "bytes": 22504,
+      "sha256": "6d2d5b0776c9ac56ce1df0f1091ed467fffa2d0aa33545bfab2931ad67cbfe5d"
+    },
+    {
+      "id": "hinata",
+      "path": "avatars/hinata.webp",
+      "type": "image/webp",
+      "bytes": 26916,
+      "sha256": "aea60ab7607e3bb1503f0fbbc57d22ce6869f96b3319558eeeb8b70bc91fce77"
+    },
+    {
+      "id": "iori",
+      "path": "avatars/iori.webp",
+      "type": "image/webp",
+      "bytes": 27996,
+      "sha256": "c6d4c9691cf56f2bdc2678c0ca145ea3153e41789641da3b8d29b3b1f7977c49"
+    },
+    {
+      "id": "itsuki",
+      "path": "avatars/itsuki.webp",
+      "type": "image/webp",
+      "bytes": 26160,
+      "sha256": "e0ba035d6ff1bbf830b17f7b8d68ec9d0badb31a0ce0f535655176eb8079fb0b"
+    },
+    {
+      "id": "kaede",
+      "path": "avatars/kaede.webp",
+      "type": "image/webp",
+      "bytes": 24542,
+      "sha256": "eb5493c88e59764cb059a1944f7a35f7776d7c3991103063c4ee12790574e9eb"
+    },
+    {
+      "id": "kaho",
+      "path": "avatars/kaho.webp",
+      "type": "image/webp",
+      "bytes": 21464,
+      "sha256": "1b3027c7d8a5c672f2e80667ba2558e2534fe7caf83f133ad2576d17f255401c"
+    },
+    {
+      "id": "kanade",
+      "path": "avatars/kanade.webp",
+      "type": "image/webp",
+      "bytes": 26110,
+      "sha256": "45b03c9811af627e1c38cf2d4af62e6058b3954785f2b04dd9bb9f50224b1d61"
+    },
+    {
+      "id": "kanon",
+      "path": "avatars/kanon.webp",
+      "type": "image/webp",
+      "bytes": 25132,
+      "sha256": "cb3201031ef71b40df5f17984e97da63224ffbf9707cfabf182cd35afcdbf5e4"
+    },
+    {
+      "id": "kaori",
+      "path": "avatars/kaori.webp",
+      "type": "image/webp",
+      "bytes": 26094,
+      "sha256": "25f464a05e127d0bc452f3e1c8e4b649372e93467ec9768b27222a513ddd3ccb"
+    },
+    {
+      "id": "keisuke",
+      "path": "avatars/keisuke.webp",
+      "type": "image/webp",
+      "bytes": 21586,
+      "sha256": "fb5bb6122f9dad4a8f07242337f3313f6c45323f6b60732fab7c6678d6c3d54a"
+    },
+    {
+      "id": "ken",
+      "path": "avatars/ken.webp",
+      "type": "image/webp",
+      "bytes": 22386,
+      "sha256": "e87a92cc03561646890f228fde2eb0becba3702ab3c3a20e7830dd254772f7b4"
+    },
+    {
+      "id": "kotone",
+      "path": "avatars/kotone.webp",
+      "type": "image/webp",
+      "bytes": 27504,
+      "sha256": "7202388e4b490bb25012870df25f87061784693cef859d1cf51cc90ed7220605"
+    },
+    {
+      "id": "kyoko",
+      "path": "avatars/kyoko.webp",
+      "type": "image/webp",
+      "bytes": 25182,
+      "sha256": "14058272a743206d500ef1d77af8db74908b990a30a09e38b53e6dbbaf5bd30a"
+    },
+    {
+      "id": "maho",
+      "path": "avatars/maho.webp",
+      "type": "image/webp",
+      "bytes": 25232,
+      "sha256": "1d861dcec04528fa7978c6c052d1014a13fe5936bfcdd61e259b170a0e19bae3"
+    },
+    {
+      "id": "makoto",
+      "path": "avatars/makoto.webp",
+      "type": "image/webp",
+      "bytes": 20864,
+      "sha256": "676a55f1b432f5839c5dd05a5ef3db8c5c804576c11fcfc997b3d0e0b1d4d3fc"
+    },
+    {
+      "id": "mamoru",
+      "path": "avatars/mamoru.webp",
+      "type": "image/webp",
+      "bytes": 25998,
+      "sha256": "65e2dc0b9dcd838ec8dac55784b4959f285b40dfa15680b9c831a6b4f7f5b61b"
+    },
+    {
+      "id": "man",
+      "path": "avatars/man.webp",
+      "type": "image/webp",
+      "bytes": 22616,
+      "sha256": "3b3e3a4b6c0669ace86d86b78f0c9075a16dae9ca24cb36dc115834f8e5b5338"
+    },
+    {
+      "id": "mio",
+      "path": "avatars/mio.webp",
+      "type": "image/webp",
+      "bytes": 26390,
+      "sha256": "55f9165e5104cfaf7c70b465612f2693cd2831f20d60b7ed18236c7baf123cdb"
+    },
+    {
+      "id": "misaki",
+      "path": "avatars/misaki.webp",
+      "type": "image/webp",
+      "bytes": 28174,
+      "sha256": "98c40d3ca45e858ef67c86cb08a6ac42a18d2938fbefd91462620f1cc6591df1"
+    },
+    {
+      "id": "naoki",
+      "path": "avatars/naoki.webp",
+      "type": "image/webp",
+      "bytes": 22268,
+      "sha256": "1f4a37ebcf131bc7cdfe677cfdfd5c269097aa62488193966975385da742a590"
+    },
+    {
+      "id": "natsume",
+      "path": "avatars/natsume.webp",
+      "type": "image/webp",
+      "bytes": 26896,
+      "sha256": "16a1b1fd7000a62eab1728f500b9457e972d7f6e9c0a7e79ecf0707c577a5996"
+    },
+    {
+      "id": "otoha",
+      "path": "avatars/otoha.webp",
+      "type": "image/webp",
+      "bytes": 27072,
+      "sha256": "c9b008d471f7af6b6ff1470bea87fbdc3c5ea7a496fe3e86a2551b701a4889dc"
+    },
+    {
+      "id": "rei",
+      "path": "avatars/rei.webp",
+      "type": "image/webp",
+      "bytes": 24292,
+      "sha256": "781bf9be27411e53a2283df09740bf59d45dfa04b72515df7dbfc2d54d6bb2d9"
+    },
+    {
+      "id": "riko",
+      "path": "avatars/riko.webp",
+      "type": "image/webp",
+      "bytes": 24694,
+      "sha256": "fbaff7e115b24a3ee102263c848e53ef3d3e9ef34bba926dc6221831883c3e1f"
+    },
+    {
+      "id": "riku",
+      "path": "avatars/riku.webp",
+      "type": "image/webp",
+      "bytes": 25736,
+      "sha256": "3fd0d1df7ce8fdcf9e5551d16bb86b9ba96568c8e66d7faa7a639b6d07423228"
+    },
+    {
+      "id": "rikyu",
+      "path": "avatars/rikyu.webp",
+      "type": "image/webp",
+      "bytes": 28392,
+      "sha256": "ad50970dc7e1cbefe717c8656e64b594a8de17b6eed070dfb65a4d9a2735e2a5"
+    },
+    {
+      "id": "sara",
+      "path": "avatars/sara.webp",
+      "type": "image/webp",
+      "bytes": 26398,
+      "sha256": "adb819f973270a341106d8fe74c8691c3c1bc90d9427b7a0ffd513edafa0392b"
+    },
+    {
+      "id": "shin",
+      "path": "avatars/shin.webp",
+      "type": "image/webp",
+      "bytes": 19456,
+      "sha256": "27a68bfe364f78643c992cfb1d626c594f85ed59b30ca19a2b5ef21dd8dd2233"
+    },
+    {
+      "id": "shizu",
+      "path": "avatars/shizu.webp",
+      "type": "image/webp",
+      "bytes": 24662,
+      "sha256": "25bdb100b5d9153f2336e59317505d04ca4ea5deb7a9bc1886b043fbbf724a25"
+    },
+    {
+      "id": "shizuku",
+      "path": "avatars/shizuku.webp",
+      "type": "image/webp",
+      "bytes": 21718,
+      "sha256": "ff27211d76bd96f5b594fc0ac5741091c02db35ed10722df61a9133bbb4c7c28"
+    },
+    {
+      "id": "shizumi",
+      "path": "avatars/shizumi.webp",
+      "type": "image/webp",
+      "bytes": 27782,
+      "sha256": "96b20ff354aa632cdc4543c28285c8cbcdde6b2a6ba24750bb6e9079308b0dcb"
+    },
+    {
+      "id": "sumiko",
+      "path": "avatars/sumiko.webp",
+      "type": "image/webp",
+      "bytes": 24412,
+      "sha256": "afa2e0dff83f4d205c6903da259114ac1714bcba3563bf000b0bce9854e03dd7"
+    },
+    {
+      "id": "susumu",
+      "path": "avatars/susumu.webp",
+      "type": "image/webp",
+      "bytes": 27318,
+      "sha256": "39e9e862c7640766b576c00f834ec29d591f3816f700ec53f9ffbc21cfcc2edf"
+    },
+    {
+      "id": "takako",
+      "path": "avatars/takako.webp",
+      "type": "image/webp",
+      "bytes": 29282,
+      "sha256": "a6a8990683b273b1722830f0481b4411f115b580d3eb6f7118a3ce9f12144c43"
+    },
+    {
+      "id": "touma",
+      "path": "avatars/touma.webp",
+      "type": "image/webp",
+      "bytes": 25916,
+      "sha256": "992e8aa64e06838f84c2760875d1160226349437b2e513dec4984db15cc4b39e"
+    },
+    {
+      "id": "tsubasa",
+      "path": "avatars/tsubasa.webp",
+      "type": "image/webp",
+      "bytes": 25932,
+      "sha256": "bc34d87d55e80d087be406902ed0be37df02514bb91f025ab5efc3a61abd6875"
+    },
+    {
+      "id": "wataru",
+      "path": "avatars/wataru.webp",
+      "type": "image/webp",
+      "bytes": 20524,
+      "sha256": "3ec06a182b49d7009e28aeacea7bac2c6a636e1b21fa650b84699d814b6d3a7c"
+    },
+    {
+      "id": "yoru",
+      "path": "avatars/yoru.webp",
+      "type": "image/webp",
+      "bytes": 23104,
+      "sha256": "8c8cab61c19c17f82158103ffac0cc2fc5738fc0de97572267bf1793b807e04c"
+    },
+    {
+      "id": "yu",
+      "path": "avatars/yu.webp",
+      "type": "image/webp",
+      "bytes": 24030,
+      "sha256": "2708f0513acd7b1148d111426f214b8325e552ecb71cb6337d41ada14e3a089e"
+    },
+    {
+      "id": "yui",
+      "path": "avatars/yui.webp",
+      "type": "image/webp",
+      "bytes": 23334,
+      "sha256": "516e2acb8a580700070b2aa3230519bf7b40e7e831e87670fbac943082cedf45"
+    },
+    {
+      "id": "yuki",
+      "path": "avatars/yuki.webp",
+      "type": "image/webp",
+      "bytes": 21452,
+      "sha256": "8e341e702529d0cf1ea78ade89952bad23d8c4a7fc47837015b0e924562b6a3d"
+    },
+    {
+      "id": "yuma",
+      "path": "avatars/yuma.webp",
+      "type": "image/webp",
+      "bytes": 24118,
+      "sha256": "04fbae4cd7bd59751aa890c43e002ff1ddbdf07dd1a1b0e07554d80edc0f808b"
+    },
+    {
+      "id": "yutaka",
+      "path": "avatars/yutaka.webp",
+      "type": "image/webp",
+      "bytes": 25594,
+      "sha256": "51f2db60e0c26d7e827ad7a1272026bd1943631a503d00abe8b7ad695f16dc2b"
+    }
+  ]
+}
